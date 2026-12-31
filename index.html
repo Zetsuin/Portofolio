@@ -19,7 +19,8 @@
       <div class="hero-left">
         <div class="calling-card">
           <span class="tag-pill" id="hero-status">AVAILABLE FOR WORK</span>
-          <h1 class="hero-name" id="hero-name">ZETSUIN</h1>
+          <h1 class="sr-only" id="hero-name">ZETSUIN</h1>
+          <canvas id="hero-name-canvas" class="hero-name-canvas" aria-hidden="true"></canvas>
           <p class="hero-role" id="hero-role">Full-Stack Developer &amp; UI Craftsman</p>
           <p class="hero-bio" id="hero-bio">
             Membangun produk web yang cepat, rapi, dan berkarakter. Fokus di antarmuka interaktif dan arsitektur yang bersih.
@@ -27,33 +28,21 @@
         </div>
 
         <nav class="battle-menu" aria-label="Navigasi utama">
-          <a href="#skills" class="p5-btn p5-btn--left" data-key="1">
-            <span class="p5-btn__badge" aria-hidden="true">1</span>
-            <span class="p5-btn__text">
-              <span class="p5-btn__label">SKILLS</span>
-              <span class="p5-btn__sub">スキル</span>
-            </span>
+          <a href="#skills" class="p5-img-btn" data-key="1">
+            <img src="assets/buttons/persona.png" alt="Skills">
+            <span class="p5-img-btn__tag"><kbd>1</kbd> SKILLS</span>
           </a>
-          <a href="#experience" class="p5-btn p5-btn--right" data-key="2">
-            <span class="p5-btn__badge p5-btn__badge--tri" aria-hidden="true">△</span>
-            <span class="p5-btn__text">
-              <span class="p5-btn__label">EXPERIENCE</span>
-              <span class="p5-btn__sub">経歴</span>
-            </span>
+          <a href="#experience" class="p5-img-btn" data-key="2">
+            <img src="assets/buttons/order.png" alt="Experience">
+            <span class="p5-img-btn__tag"><kbd>2</kbd> EXPERIENCE</span>
           </a>
-          <a href="#portfolio" class="p5-btn p5-btn--left" data-key="3">
-            <span class="p5-btn__badge p5-btn__badge--sq" aria-hidden="true">□</span>
-            <span class="p5-btn__text">
-              <span class="p5-btn__label">PORTFOLIO</span>
-              <span class="p5-btn__sub">作品</span>
-            </span>
+          <a href="#portfolio" class="p5-img-btn" data-key="3">
+            <img src="assets/buttons/sword.png" alt="Portfolio">
+            <span class="p5-img-btn__tag"><kbd>3</kbd> PORTFOLIO</span>
           </a>
-          <a href="#contact" class="p5-btn p5-btn--right" data-key="4">
-            <span class="p5-btn__badge p5-btn__badge--cir" aria-hidden="true">○</span>
-            <span class="p5-btn__text">
-              <span class="p5-btn__label">CONTACT</span>
-              <span class="p5-btn__sub">連絡先</span>
-            </span>
+          <a href="#contact" class="p5-img-btn" data-key="4">
+            <img src="assets/buttons/guard.png" alt="Contact">
+            <span class="p5-img-btn__tag"><kbd>4</kbd> CONTACT</span>
           </a>
         </nav>
 
