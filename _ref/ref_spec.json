@@ -1,0 +1,116 @@
+{
+  "notes": "Merged visual & pixel specification for _ref assets (model has no image input).",
+  "assets": {
+    "Design1.jpeg": {
+      "type": "ilustrasi potret bergaya manga",
+      "size": [2576, 859],
+      "ratio": "3:1",
+      "colors": {
+        "merah": "#CB0101",
+        "hitam": "#000000",
+        "putih": "#FFFFFF",
+        "abu_bayangan": "#BBBBBB"
+      },
+      "subject": {
+        "description": "pria muda, rambut hitam pendek, kemeja putih",
+        "pose": "tangan bersedekap, senyum tipis",
+        "position": "kanan"
+      },
+      "background": { "left": "merah", "right": "hitam" },
+      "layout": {
+        "figur": [1555, 0, 610, 859],
+        "kepala": [1775, 0, 255, 330],
+        "tangan_bersedekap": [1565, 555, 570, 270],
+        "ruang_kosong_kiri": [0, 0, 1500, 859]
+      },
+      "empty_space": "kiri, cocok untuk teks atau tombol",
+      "gaya": "tinta manga, garis tegas, bayangan datar, latar dua warna"
+    },
+    "Design2.jpeg": {
+      "type": "banner bergaya Persona 5",
+      "size": [736, 414],
+      "ratio": "16:9",
+      "frame_color": "#101018",
+      "artwork": [5, 62, 726, 291],
+      "colors_approx": {
+        "toska": "#2EC4C0",
+        "merah": "#C8101E",
+        "hitam": "#070607",
+        "putih": "#FFFFFF"
+      },
+      "background": ["merah", "hitam", "putih", "toska", "halftone"],
+      "character": "Joker, tampak samping menghadap kiri, mata merah",
+      "layout": {
+        "karakter": [150, 62, 270, 290],
+        "ORDER_L2": [18, 228, 138, 45],
+        "GUN": [65, 268, 82, 68],
+        "PERSONA": [462, 66, 122, 80],
+        "ITEM": [420, 140, 103, 64],
+        "SWORD": [527, 148, 148, 54],
+        "GUARD": [476, 210, 126, 62],
+        "bar_sosial": [390, 290, 340, 55]
+      },
+      "elements": {
+        "left_menu": ["ORDER (L2)", "GUN"],
+        "right_menu": ["PERSONA (△)", "ITEM (□)", "SWORD (○)", "GUARD (✕)"],
+        "bottom_right": ["Discord", "Pinterest", "WhatsApp", "FLEWZZR"]
+      },
+      "lapisan": ["latar kolase", "karakter", "label menu", "bar sosial"]
+    },
+    "Button_ref.jpg": {
+      "type": "referensi tombol menu pertarungan",
+      "size": [763, 623],
+      "ratio": "1.22:1",
+      "colors": {
+        "latar": "#FFFFFF",
+        "hitam": "#020102",
+        "merah": "#F22D19"
+      },
+      "icon_colors_approx": {
+        "segitiga": "#35C8D8",
+        "kotak": "#E56FC0",
+        "lingkaran": "#F0607A",
+        "silang": "#4A9BE8"
+      },
+      "style": "bidang hitam runcing, teks putih, bayangan merah, subjudul Jepang",
+      "tipografi": "sans-serif sangat tebal, huruf kapital miring mengikuti label, subjudul Jepang putih",
+      "layout": {
+        "ORDER_L2": [20, 156, 266, 160],
+        "GUN": [27, 325, 270, 92],
+        "PERSONA": [357, 186, 276, 130],
+        "ITEM": [324, 313, 161, 80],
+        "SWORD": [485, 355, 253, 100],
+        "GUARD": [364, 404, 250, 150]
+      },
+      "buttons": [
+        { "label": "ORDER", "input": "L2", "side": "kiri" },
+        { "label": "GUN", "input": "D-pad", "side": "kiri" },
+        { "label": "PERSONA", "input": "△", "side": "kanan" },
+        { "label": "ITEM", "input": "□", "side": "kanan" },
+        { "label": "SWORD", "input": "○", "side": "kanan" },
+        { "label": "GUARD", "input": "✕", "side": "kanan" }
+      ]
+    },
+    "Wrap_asset.jpg": {
+      "type": "aset sapuan sobek",
+      "size": [728, 407],
+      "ratio": "16:9",
+      "colors": {
+        "merah": "#BC2127",
+        "merah_gelap": "#9D1C22",
+        "putih": "#FFFFFF",
+        "kotak_abu": "#CCCCCC",
+        "outline": "#000000"
+      },
+      "direction": "miring dari kiri bawah ke kanan atas",
+      "kemiringan": "naik ke kanan, sekitar 15-20 derajat",
+      "details": "goresan putih mirip huruf Jepang di sisi kanan",
+      "layout": {
+        "pita_merah": [0, 70, 728, 250],
+        "goresan_putih": [450, 5, 235, 300]
+      },
+      "has_transparency": false,
+      "note": "pola kotak-kotak ikut menjadi bagian gambar"
+    }
+  }
+}
