@@ -90,7 +90,7 @@ function measureGlyph(ch, size, family) {
 function renderP5Name(text, canvas) {
   if (!canvas || !text) return;
   const fontSize = 74;
-  const fontFamily = '"P5Menu", Impact, "Arial Black", sans-serif';
+  const fontFamily = '"KoreanKRSM", sans-serif';
   const gutter = 4;
   const pad = 16;
 

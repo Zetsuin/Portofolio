@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "P5Menu";
-  src: url("Persona5MenuFontPrototype-Regular.ttf") format("truetype");
+  font-family: "KoreanKRSM";
+  src: url("assets/KoreanKRSM.ttf") format("truetype");
   font-display: swap;
 }
 
@@ -15,7 +15,7 @@
   --tri: #35C8D8;
   --sq: #E56FC0;
   --cir: #F0607A;
-  --font-display: "P5Menu", Impact, "Arial Black", sans-serif;
+  --font-display: "KoreanKRSM", sans-serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
