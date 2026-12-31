@@ -323,18 +323,15 @@ body {
 .section-title {
   margin: 0;
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.8rem;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
 }
 
-.title-block {
-  font-family: var(--font-display);
-  font-size: clamp(1.9rem, 4vw, 2.7rem);
-  background: var(--white);
-  color: var(--black);
-  padding: 0.2rem 1.1rem;
-  transform: skewX(-10deg);
-  box-shadow: 6px 6px 0 var(--red-bright);
+.p5-title-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .title-jp {

@@ -87,9 +87,8 @@ function measureGlyph(ch, size, family) {
   return { top, left, width: Math.max(1, right - left), height: Math.max(1, bottom - top) };
 }
 
-function renderP5Name(text, canvas) {
+function renderP5Name(text, canvas, fontSize = 74) {
   if (!canvas || !text) return;
-  const fontSize = 74;
   const fontFamily = '"KoreanKRSM", sans-serif';
   const gutter = 4;
   const pad = 16;
@@ -218,11 +217,17 @@ function renderProfile() {
   document.getElementById("footer-name").textContent = name;
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  const canvas = document.getElementById("hero-name-canvas");
+  const renderAllP5Text = () => {
+    renderP5Name(name, document.getElementById("hero-name-canvas"), 74);
+    document.querySelectorAll("canvas[data-p5-text]").forEach((c) => {
+      renderP5Name(c.dataset.p5Text, c, 46);
+    });
+  };
+
   if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(() => renderP5Name(name, canvas));
+    document.fonts.ready.then(renderAllP5Text);
   } else {
-    renderP5Name(name, canvas);
+    renderAllP5Text();
   }
 }
 
