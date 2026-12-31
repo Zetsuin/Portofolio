@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZETSUIN // Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#skills">Langsung ke konten</a>
+
+  <header class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-bg-red"></div>
+      <div class="hero-bg-black"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="calling-card">
+          <span class="tag-pill" id="hero-status">AVAILABLE FOR WORK</span>
+          <h1 class="hero-name" id="hero-name">ZETSUIN</h1>
+          <p class="hero-role" id="hero-role">Full-Stack Developer &amp; UI Craftsman</p>
+          <p class="hero-bio" id="hero-bio">
+            Membangun produk web yang cepat, rapi, dan berkarakter. Fokus di antarmuka interaktif dan arsitektur yang bersih.
+          </p>
+        </div>
+
+        <nav class="battle-menu" aria-label="Navigasi utama">
+          <a href="#skills" class="p5-btn p5-btn--left" data-key="1">
+            <span class="p5-btn__badge" aria-hidden="true">1</span>
+            <span class="p5-btn__text">
+              <span class="p5-btn__label">SKILLS</span>
+              <span class="p5-btn__sub">スキル</span>
+            </span>
+          </a>
+          <a href="#experience" class="p5-btn p5-btn--right" data-key="2">
+            <span class="p5-btn__badge p5-btn__badge--tri" aria-hidden="true">△</span>
+            <span class="p5-btn__text">
+              <span class="p5-btn__label">EXPERIENCE</span>
+              <span class="p5-btn__sub">経歴</span>
+            </span>
+          </a>
+          <a href="#portfolio" class="p5-btn p5-btn--left" data-key="3">
+            <span class="p5-btn__badge p5-btn__badge--sq" aria-hidden="true">□</span>
+            <span class="p5-btn__text">
+              <span class="p5-btn__label">PORTFOLIO</span>
+              <span class="p5-btn__sub">作品</span>
+            </span>
+          </a>
+          <a href="#contact" class="p5-btn p5-btn--right" data-key="4">
+            <span class="p5-btn__badge p5-btn__badge--cir" aria-hidden="true">○</span>
+            <span class="p5-btn__text">
+              <span class="p5-btn__label">CONTACT</span>
+              <span class="p5-btn__sub">連絡先</span>
+            </span>
+          </a>
+        </nav>
+
+        <p class="key-hint" aria-hidden="true">Tekan tombol <kbd>1</kbd>–<kbd>4</kbd> untuk lompat ke section</p>
+      </div>
+
+      <div class="hero-right">
+        <div class="character-frame">
+          <img src="assets/character.png" alt="Ilustrasi karakter Zetsuin" class="character-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="torn-divider" aria-hidden="true">
+    <div class="torn-ribbon">
+      <span class="torn-kanji">怪盗団</span>
+    </div>
+  </div>
+
+  <main>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 class="section-title" id="skills-title">
+          <span class="title-block">SKILLS</span>
+          <span class="title-jp" aria-hidden="true">能力値</span>
+        </h2>
+      </div>
+      <div class="skills-grid" id="skills-list"></div>
+    </section>
+
+    <section class="section section--alt" id="experience" aria-labelledby="exp-title">
+      <div class="section-head">
+        <h2 class="section-title" id="exp-title">
+          <span class="title-block">EXPERIENCE</span>
+          <span class="title-jp" aria-hidden="true">活動記録</span>
+        </h2>
+      </div>
+      <ol class="exp-timeline" id="exp-list"></ol>
+    </section>
+
+    <section class="section" id="portfolio" aria-labelledby="porto-title">
+      <div class="section-head section-head--row">
+        <h2 class="section-title" id="porto-title">
+          <span class="title-block">PORTFOLIO</span>
+          <span class="title-jp" aria-hidden="true">実績一覧</span>
+        </h2>
+        <div class="filter-bar" id="porto-filters" role="group" aria-label="Filter kategori project"></div>
+      </div>
+      <div class="porto-grid" id="porto-list"></div>
+    </section>
+
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="section-head">
+        <h2 class="section-title" id="contact-title">
+          <span class="title-block">CONTACT</span>
+          <span class="title-jp" aria-hidden="true">予告状</span>
+        </h2>
+      </div>
+      <div class="contact-card">
+        <p class="contact-lead" id="contact-lead">Punya ide project atau kolaborasi? Kirim pesan langsung.</p>
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> <span id="footer-name">ZETSUIN</span>. Built with Persona 5 spirit.</p>
+    <a href="#top" class="back-top">TOP ▲</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
