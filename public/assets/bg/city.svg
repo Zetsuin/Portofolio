@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <rect width="1920" height="1080" fill="#140A24" />
+  <g fill="#FFFFFF" opacity="0.55">
+    <circle cx="140" cy="110" r="2" />
+    <circle cx="320" cy="80" r="1.5" />
+    <circle cx="540" cy="170" r="2.2" />
+    <circle cx="760" cy="95" r="1.5" />
+    <circle cx="980" cy="145" r="2" />
+    <circle cx="1220" cy="70" r="2.5" />
+    <circle cx="1460" cy="130" r="1.5" />
+    <circle cx="1690" cy="90" r="2" />
+    <circle cx="1820" cy="210" r="1.5" />
+    <circle cx="240" cy="240" r="1.5" />
+    <circle cx="1120" cy="220" r="2" />
+  </g>
+  <!-- Far skyline -->
+  <polygon points="0,1080 0,540 160,500 160,1080" fill="#1B1924" />
+  <polygon points="160,1080 160,460 340,420 340,1080" fill="#23202E" />
+  <polygon points="340,1080 340,560 520,520 520,1080" fill="#17151F" />
+  <polygon points="520,1080 520,390 730,350 730,1080" fill="#252230" />
+  <polygon points="730,1080 730,490 920,450 920,1080" fill="#1B1924" />
+  <polygon points="920,1080 920,340 1160,300 1160,1080" fill="#221F2D" />
+  <polygon points="1160,1080 1160,480 1380,440 1380,1080" fill="#181620" />
+  <polygon points="1380,1080 1380,380 1620,340 1620,1080" fill="#24212F" />
+  <polygon points="1620,1080 1620,500 1920,450 1920,1080" fill="#1B1924" />
+  <!-- Isometric foreground blocks -->
+  <polygon points="60,1080 60,740 240,660 240,1080" fill="#100F16" />
+  <polygon points="240,660 400,720 400,1080 240,1080" fill="#0A090F" />
+  <polygon points="560,1080 560,640 760,580 760,1080" fill="#121118" />
+  <polygon points="760,580 940,650 940,1080 760,1080" fill="#09080D" />
+  <polygon points="1100,1080 1100,620 1320,550 1320,1080" fill="#111017" />
+  <polygon points="1320,550 1510,630 1510,1080 1320,1080" fill="#09080D" />
+  <polygon points="1580,1080 1580,700 1790,630 1790,1080" fill="#121118" />
+  <!-- Red city beacons -->
+  <g fill="#E60012">
+    <rect x="615" y="385" width="12" height="12" />
+    <rect x="995" y="335" width="14" height="14" />
+    <rect x="1480" y="375" width="12" height="12" />
+    <rect x="180" y="495" width="10" height="10" />
+    <rect x="650" y="690" width="16" height="8" />
+    <rect x="1210" y="650" width="16" height="8" />
+    <rect x="1670" y="740" width="16" height="8" />
+  </g>
+</svg>

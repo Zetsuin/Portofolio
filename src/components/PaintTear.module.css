@@ -1,0 +1,7 @@
+.tear {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  transform: rotate(-17deg);
+}

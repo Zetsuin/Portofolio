@@ -1,0 +1,29 @@
+:root {
+  /* Warna utama & porsi layar */
+  --red: #E60012;
+  --black: #050505;
+  --white: #FFFFFF;
+  --red-dark: #870006;
+  --gray: #57545E;
+  --cyan: #35C8D8;
+  --pink: #E56FC0;
+  --blue: #4A9BE8;
+
+  /* Tipografi */
+  --font-display: 'Anton', sans-serif;
+  --font-label: 'Oswald', sans-serif;
+  --font-body: 'Rubik', sans-serif;
+  --font-jp: 'Noto Sans JP', sans-serif;
+
+  /* Lapisan z-index */
+  --z-base: 0;
+  --z-bg: 10;
+  --z-wedge: 20;
+  --z-pattern: 30;
+  --z-portrait: 40;
+  --z-panel: 50;
+  --z-title: 60;
+  --z-hint: 70;
+  --z-transition: 90;
+  --z-cursor: 100;
+}

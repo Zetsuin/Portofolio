@@ -1,0 +1,15 @@
+.wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 1;
+}
+
+.svg {
+  width: 140%;
+  height: 140%;
+  margin-left: -20%;
+  margin-top: -20%;
+  transform-origin: 50% 50%;
+}

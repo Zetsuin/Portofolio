@@ -1,0 +1,77 @@
+.screen {
+  position: relative;
+}
+
+.rays {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.portraitSlot {
+  position: absolute;
+  left: 49.5vw;
+  right: 6vw;
+  bottom: 0;
+  height: 98vh;
+}
+
+.menuStack {
+  position: absolute;
+  left: 3vw;
+  top: 7vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dialogSlot {
+  position: absolute;
+  right: 3vw;
+  bottom: 14vh;
+  width: min(560px, 40vw);
+}
+
+.commandTitle {
+  position: absolute;
+  left: 50%;
+  bottom: 2.5vh;
+  transform: translateX(-50%) rotate(-10deg);
+}
+
+@media (max-width: 767px) {
+  .portraitSlot {
+    position: relative;
+    left: auto;
+    right: auto;
+    width: 100%;
+    height: 45dvh;
+    padding-top: 12px;
+  }
+
+  .menuStack {
+    position: relative;
+    left: auto;
+    top: auto;
+    padding: 16px 6vw;
+    align-items: center;
+  }
+
+  .dialogSlot {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    padding: 0 16px 24px;
+  }
+
+  .commandTitle {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    transform: rotate(-4deg);
+    padding: 0 20px 88px;
+    text-align: center;
+  }
+}

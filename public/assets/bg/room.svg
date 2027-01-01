@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <rect width="1920" height="1080" fill="#0E0D11" />
+  <!-- Room wall & booth geometry -->
+  <polygon points="0,0 1120,0 980,760 0,820" fill="#17151C" />
+  <polygon points="0,820 980,760 1920,860 1920,1080 0,1080" fill="#07070A" />
+  <!-- Window frame -->
+  <polygon points="140,120 680,80 650,520 120,540" fill="#09080D" stroke="#2D2A36" stroke-width="10" />
+  <line x1="400" y1="100" x2="385" y2="530" stroke="#2D2A36" stroke-width="8" />
+  <line x1="130" y1="320" x2="665" y2="295" stroke="#2D2A36" stroke-width="8" />
+  <!-- Counter & pendant silhouette -->
+  <polygon points="240,650 1120,610 1180,760 200,800" fill="#1D1A22" />
+  <polygon points="480,0 500,0 495,210 485,210" fill="#050505" />
+  <polygon points="430,210 550,210 580,260 400,260" fill="#2A2733" />
+  <polygon points="420,260 560,260 520,275 460,275" fill="#E60012" opacity="0.65" />
+</svg>

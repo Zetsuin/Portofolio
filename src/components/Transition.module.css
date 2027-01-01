@@ -1,0 +1,33 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.blackPanel,
+.redPanel {
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  left: -15%;
+  right: -15%;
+}
+
+.blackPanel {
+  background: var(--black);
+}
+
+.redPanel {
+  background: var(--red);
+  border-left: 10px solid var(--white);
+  border-right: 10px solid var(--white);
+}
+
+.runner {
+  position: absolute;
+  top: 28%;
+  width: 180px;
+  height: auto;
+}

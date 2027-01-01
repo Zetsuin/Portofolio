@@ -1,0 +1,181 @@
+.screen {
+  position: relative;
+}
+
+.blackWedge {
+  position: absolute;
+  inset: 0;
+  background: var(--black);
+  clip-path: polygon(68% 0, 100% 0, 100% 100%, 60% 100%);
+}
+
+.shards {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.halftoneCorner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28vw;
+  height: 22vh;
+  opacity: 0.25;
+  clip-path: polygon(0 0, 100% 0, 45% 100%, 0 100%);
+  pointer-events: none;
+}
+
+.tearWrap {
+  position: absolute;
+  left: 4vw;
+  top: 18vh;
+  width: 48vw;
+  pointer-events: none;
+}
+
+.portraitSlot {
+  position: absolute;
+  left: 57.3vw;
+  right: 2vw;
+  bottom: 0;
+  height: 100vh;
+}
+
+.heroLeft {
+  position: relative;
+  height: 100%;
+}
+
+.nameBlock {
+  position: absolute;
+  left: 6.25vw;
+  top: 18vh;
+  max-width: 47vw;
+  transform: rotate(-6deg);
+  transform-origin: left center;
+}
+
+.roleBanner {
+  position: absolute;
+  left: 7.3vw;
+  top: 46vh;
+  width: min(640px, 42vw);
+  min-height: 74px;
+  background: var(--black);
+  border-left: 8px solid var(--white);
+  display: flex;
+  align-items: center;
+  padding: 10px 36px;
+}
+
+.roleText {
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: clamp(20px, 1.875vw, 36px);
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.startBtn {
+  position: absolute;
+  left: 10.4vw;
+  top: 57vh;
+  width: clamp(260px, 21.8vw, 420px);
+  height: clamp(82px, 12vh, 130px);
+  background: var(--white);
+  color: var(--black);
+  border: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+}
+
+.startBtn:hover,
+.startBtn:focus-visible {
+  background: var(--black);
+  color: var(--white);
+}
+
+.startText {
+  font-family: var(--font-display);
+  font-size: clamp(44px, 3.6vw, 72px);
+  letter-spacing: 0.06em;
+  transform: skewX(-8deg);
+}
+
+.dialogWrap {
+  position: absolute;
+  left: 4.5vw;
+  bottom: 4.5vh;
+  width: min(740px, 48vw);
+}
+
+.credit {
+  position: fixed;
+  left: 24px;
+  bottom: 10px;
+  font-size: 12px;
+  color: var(--white);
+  opacity: 0.85;
+}
+
+@media (max-width: 767px) {
+  .blackWedge {
+    clip-path: polygon(0 0, 100% 0, 100% 45dvh, 0 38dvh);
+  }
+
+  .portraitSlot {
+    position: relative;
+    left: auto;
+    right: auto;
+    width: 100%;
+    height: 45dvh;
+    padding-top: 12px;
+  }
+
+  .tearWrap {
+    width: 92vw;
+    top: 42dvh;
+  }
+
+  .heroLeft {
+    padding: 16px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nameBlock,
+  .roleBanner,
+  .startBtn,
+  .dialogWrap {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+  }
+
+  .roleBanner {
+    min-height: 58px;
+  }
+
+  .startBtn {
+    width: 88vw;
+    height: 76px;
+  }
+
+  .dialogWrap {
+    padding: 0 16px 76px;
+  }
+
+  .credit {
+    position: static;
+    padding: 0 20px 80px;
+  }
+}

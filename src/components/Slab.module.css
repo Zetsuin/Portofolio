@@ -1,0 +1,70 @@
+.root {
+  position: relative;
+  display: block;
+}
+
+.slab {
+  clip-path: polygon(0 12%, 97% 0, 100% 86%, 4% 100%);
+}
+
+.spike {
+  clip-path: polygon(0 50%, 14% 8%, 100% 0, 95% 92%, 12% 78%);
+}
+
+.banner {
+  clip-path: polygon(3% 0, 100% 10%, 96% 100%, 0 88%);
+}
+
+.shard {
+  clip-path: polygon(0 40%, 100% 0, 62% 100%);
+}
+
+.shadow {
+  position: absolute;
+  inset: 0;
+  transform: translate(14px, 12px) rotate(2deg);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.shadow_red {
+  background: var(--red-dark);
+}
+
+.shadow_black {
+  background: var(--black);
+}
+
+.outerBlack {
+  position: relative;
+  z-index: 1;
+  background: var(--black);
+  padding: 6px;
+}
+
+.outerWhite {
+  background: var(--white);
+  padding: 6px;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.fill_black {
+  background: var(--black);
+  color: var(--white);
+}
+
+.fill_white {
+  background: var(--white);
+  color: var(--black);
+}
+
+.fill_red {
+  background: var(--red);
+  color: var(--white);
+}

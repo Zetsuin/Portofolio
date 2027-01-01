@@ -1,0 +1,44 @@
+.wrap {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  line-height: 0.92;
+  user-select: none;
+}
+
+.space {
+  display: inline-block;
+  width: 0.28em;
+}
+
+.outer {
+  display: inline-block;
+  position: relative;
+}
+
+.glyph {
+  display: inline-block;
+  padding: 0.04em 0.14em;
+  line-height: 0.95;
+}
+
+.white {
+  background: var(--white);
+  color: var(--black);
+}
+
+.red {
+  background: var(--red);
+  color: var(--white);
+}
+
+.stroke {
+  background: transparent;
+  color: var(--white);
+  padding: 0.02em 0.05em;
+  -webkit-text-stroke: 8px var(--black);
+  paint-order: stroke fill;
+}

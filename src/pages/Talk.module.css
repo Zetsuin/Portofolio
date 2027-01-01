@@ -1,0 +1,218 @@
+.screen {
+  position: relative;
+  background: var(--black);
+}
+
+.roomBg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
+  pointer-events: none;
+}
+
+.patternSide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 55vw;
+  opacity: 0.28;
+  overflow: hidden;
+  z-index: var(--z-pattern);
+}
+
+.header {
+  position: absolute;
+  left: 3.5vw;
+  top: 3.5vh;
+  transform: rotate(-6deg);
+}
+
+.portraitFrameOuter {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: clamp(320px, 37.5vw, 720px);
+  background: var(--white);
+  clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+  padding-left: 16px;
+}
+
+.portraitFrameInner {
+  width: 100%;
+  height: 100%;
+  background: var(--red);
+  clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+  overflow: hidden;
+}
+
+.choices {
+  position: absolute;
+  left: 8.3vw;
+  top: 34vh;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: min(460px, 46vw);
+}
+
+.choiceBtn {
+  min-height: 62px;
+  padding: 12px 32px;
+  border: 5px solid var(--black);
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2vw, 38px);
+  text-transform: uppercase;
+  text-align: left;
+  cursor: pointer;
+  clip-path: polygon(2% 0, 100% 12%, 96% 100%, 0 88%);
+  transition: transform 110ms ease-out;
+}
+
+.choiceWhite {
+  background: var(--white);
+  color: var(--black);
+  transform: rotate(-3deg);
+}
+
+.choiceBlack {
+  background: var(--black);
+  color: var(--white);
+  border-color: var(--white);
+  transform: rotate(2deg);
+}
+
+.choiceSelected {
+  background: var(--red);
+  color: var(--white);
+  border-color: var(--white);
+  transform: translateX(24px) scale(1.06);
+}
+
+.socialRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.socialLink {
+  background: var(--black);
+  color: var(--white);
+  border: 2px solid var(--white);
+  padding: 6px 14px;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-family: var(--font-label);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.socialLink:hover {
+  background: var(--red);
+}
+
+.form {
+  position: absolute;
+  left: 8.3vw;
+  top: 25vh;
+  width: min(520px, 48vw);
+  background: var(--black);
+  border: 6px solid var(--white);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fieldLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--cyan);
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--white);
+  color: var(--black);
+  border: 3px solid var(--black);
+  font-family: var(--font-body);
+  font-size: 16px;
+  min-height: 48px;
+}
+
+.submitBtn {
+  align-self: flex-start;
+  min-height: 48px;
+  padding: 10px 24px;
+  background: var(--red);
+  color: var(--white);
+  border: 4px solid var(--white);
+  font-family: var(--font-display);
+  font-size: 24px;
+  cursor: pointer;
+  transform: skewX(-8deg);
+}
+
+.submitBtn:hover {
+  background: var(--white);
+  color: var(--black);
+}
+
+.dialogSlot {
+  position: absolute;
+  left: 8.3vw;
+  bottom: 6vh;
+  width: min(920px, 54vw);
+  cursor: pointer;
+}
+
+@media (max-width: 767px) {
+  .header {
+    position: relative;
+    left: auto;
+    top: auto;
+    padding: 16px 20px 0;
+  }
+
+  .portraitFrameOuter {
+    position: relative;
+    right: auto;
+    width: 100%;
+    height: 45dvh;
+    clip-path: none;
+    padding-left: 0;
+    border-bottom: 8px solid var(--white);
+  }
+
+  .portraitFrameInner {
+    clip-path: none;
+  }
+
+  .choices,
+  .form {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 88vw;
+    margin: 20px auto;
+  }
+
+  .dialogSlot {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    width: 94vw;
+    margin: 12px auto 96px;
+  }
+}
